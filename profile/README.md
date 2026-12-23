@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow_us-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/thinqit-teh/posts/)
 [![Email](https://img.shields.io/badge/Email-team@thethinqit.com-0d9488?style=for-the-badge)](mailto:team@thethinqit.com)
 
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/assets/hero.svg" alt="Scattered tools in, one working system out" width="100%" />
+<img src="https://raw.githubusercontent.com/The-ThinQiT/.github/main/profile/assets/hero.svg" alt="Scattered tools in, one working system out" width="100%" />
 
 ### [📅 Book a strategy consultation →](https://www.thethinqit.com/book-consultation)
 
@@ -52,7 +52,7 @@ We start with the business problem, then decide what to build, buy, automate or 
 
 ## How we work
 
-<img src="https://raw.githubusercontent.com/YOUR-ORG/.github/main/profile/assets/process.svg" alt="Discover, Diagnose, Design, Execute, Optimize" width="100%" />
+<img src="https://raw.githubusercontent.com/The-ThinQiT/.github/main/profile/assets/process.svg" alt="Discover, Diagnose, Design, Execute, Optimize" width="100%" />
 
 No code is written until we've agreed the diagnosis and roadmap with you. Most clients see a first measurable outcome within **30–60 days**.
 
