@@ -44,7 +44,7 @@
 
 </div>
 
-Most growing businesses do not need more disconnected tools — they need clarity on what to build, buy, automate, or ignore [0.1.12]. We start with the business problem, then engineer the systems that move revenue, margin, and team speed [0.1.10].
+Most growing businesses do not need more disconnected tools — they need clarity on what to build, buy, automate, or ignore [0.1.18]. We start with the business problem, then engineer the systems that move revenue, margin, and team speed [0.1.16].
 
 ---
 
@@ -83,7 +83,7 @@ Most growing businesses do not need more disconnected tools — they need clarit
 | **Manufacturing** | Replaced disconnected production, quality, and dispatch spreadsheets | **−41%** order-to-dispatch time · **12 hrs** saved per plant/week |
 | **Recruitment** | Automated candidate status updates for an executive search firm | **3.2×** faster candidate response · **+28%** placements per consultant |
 
-We work across **14 sectors**, including healthcare, manufacturing, recruitment, professional services, education, wholesale distribution, e-commerce, and founder-led brands [0.1.10].
+We work across **14 sectors**, including healthcare, manufacturing, recruitment, professional services, education, wholesale distribution, e-commerce, and founder-led brands [0.1.16].
 
 ---
 
@@ -93,9 +93,9 @@ We work across **14 sectors**, including healthcare, manufacturing, recruitment,
   <img src="https://thethinqit.com" alt="ThinQiT operator diagnostics" width="420" />
 </p>
 
-- **[The ROI Lens Calculator](https://www.thethinqit.com/)** — Estimate annual labor savings and revenue lift from workflow automation (modeled on 62% automation efficiency across 48 working weeks) [0.1.10].
-- **[AI & Automation Readiness Score](https://www.thethinqit.com/)** — A 60-second, 5-question diagnostic used by 400+ operators with a personalized PDF report [0.1.10].
-- **[Website Audit & Competitor Analysis](https://www.thethinqit.com/)** — Spot conversion leaks and competitive gaps before committing budget [0.1.10].
+- **[The ROI Lens Calculator](https://www.thethinqit.com/)** — Estimate annual labor savings and revenue lift from workflow automation (modeled on 62% automation efficiency across 48 working weeks) [0.1.16].
+- **[AI & Automation Readiness Score](https://www.thethinqit.com/)** — A 60-second, 5-question diagnostic used by 400+ operators with a personalized PDF report [0.1.16].
+- **[Website Audit & Competitor Analysis](https://www.thethinqit.com/)** — Spot conversion leaks and competitive gaps before committing budget [0.1.16].
 
 ---
 
