@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://thethinqit.com](https://www.thethinqit.com/logo.jpeg)" alt="ThinQiT Logo" width="88" />
+<img src="https://www.thethinqit.com/logo.jpeg" alt="ThinQiT Logo" width="88" />
 
 # ThinQiT
 
